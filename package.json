@@ -1,0 +1,10 @@
+{
+  "name": "aditi-acharya-personal-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A buildless personal research website.",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "export": "python3 scripts/package_site.py"
+  }
+}
