@@ -69,7 +69,7 @@
         <!-- Add real milestones here, newest first. Keep permanent links in Research. -->
         <article class="update">
           <time datetime="2026-12">Dec 2026</time>
-          <div><span class="update-type">Conference</span><p>Presenting <a href="#cdc">Geometry-Induced Contraction Degradation in Learning-Enabled Observers</a> at IEEE CDC in Honolulu.</p></div>
+          <div><span class="update-type">Conference</span><p>Presenting <a href="#cdc">Geometry–Induced Contraction Degradation and Stabilization of Learning-Enabled Observers</a> at IEEE CDC in Honolulu.</p></div>
         </article>
         <article class="update">
           <time datetime="2026-10">Oct 2026</time>
@@ -77,7 +77,7 @@
         </article>
         <article class="update">
           <time datetime="2026-04">Apr 2026</time>
-          <div><span class="update-type">Paper accepted</span><p><a href="#cdc">Geometry-Induced Contraction Degradation in Learning-Enabled Observers</a> accepted at IEEE CDC 2026.</p></div>
+          <div><span class="update-type">Paper accepted</span><p><a href="#cdc">Geometry–Induced Contraction Degradation and Stabilization of Learning-Enabled Observers</a> accepted at IEEE CDC 2026.</p></div>
         </article>
       </div>
     </section>
@@ -88,10 +88,14 @@
         <div class="papers">
           <article class="paper" id="cdc">
             <div class="paper-meta"><span>IEEE CDC 2026</span><span class="status">Accepted</span></div>
-            <h3>Geometry-Induced Contraction Degradation in Learning-Enabled Observers</h3>
+            <h3>Geometry–Induced Contraction Degradation and Stabilization of Learning-Enabled Observers</h3>
             <p class="paper-authors">Aditi Acharya, Andrew Fleck</p>
             <p>How measurement geometry affects observer contraction, the limits of scalar gain adjustment, and conditions for certified intervention.</p>
             <div class="paper-topics" aria-label="Topics"><span>Contraction analysis</span><span>Learning-enabled observers</span></div>
+            <details class="paper-abstract">
+              <summary aria-label="Read abstract for CDC paper">Abstract</summary>
+              <div class="abstract-content"><p>Learned perception models increasingly serve as measurement maps within nonlinear observers. Their state-dependent Jacobians introduce measurement geometry that measurement-value accuracy does not constrain. Even when measurements satisfy standard accuracy criteria, the corresponding one-step Euclidean error operator can be noncontractive. Improving measurement accuracy or retuning the correction strength may leave this observer-level contraction failure unresolved. We derive the exact estimation-error operator and use it to determine whether scalar-gain adjustment can restore contraction or the correction structure must change. The analysis separates three distinct cases: a conservative certificate may be inconclusive, the nominal gain may be exactly noncontractive, or the correction geometry may lie beyond scalar-gain repair. Convexity makes this recovery boundary exactly computable. When scalar recovery remains possible, uncertainty-aware envelopes define a safe projection that changes the nominal gain only when contraction and same-state improvement are certified. Uniform local certification yields exponential error decay and explicit disturbance-dependent bounds. The method uses local composite-Jacobian information or a certified approximation and requires no retraining. Scalar experiments demonstrate certified contraction recovery and improved tracking when the geometry permits. Controlled real-image experiments provide numerical evidence of scalar-unrecoverable contraction loss despite accurate learned measurements.</p></div>
+            </details>
             <div class="paper-links"><a href="https://arxiv.org/abs/2608.14925" aria-label="CDC paper preprint on arXiv">Preprint · arXiv</a></div>
           </article>
           <article class="paper" id="sii">
@@ -100,6 +104,10 @@
             <p class="paper-authors">Aditi Acharya, Andrew Fleck</p>
             <p>Identical available inputs can require incompatible observer actions. The resulting limitation depends on the information interface and the permitted action family.</p>
             <div class="paper-topics" aria-label="Topics"><span>Decision limits</span><span>Observer intervention</span></div>
+            <details class="paper-abstract">
+              <summary aria-label="Read abstract for SII paper">Abstract</summary>
+              <div class="abstract-content"><p>Observer scheduling can fail before policy design begins: a prescribed information interface can map histories requiring incompatible next actions to the same scheduler input. We formalize this failure as information–action geometry under causal compression. Coherent corruption makes the obstruction physically consequential by allowing a bounded, diagnostically nominal observer to follow the wrong physical interface. An exact fiberwise criterion determines whether any deterministic packet-only scheduler can satisfy all histories, and its minimax value gives the exact worst-case violation remaining after optimization over the entire packet-only policy class. Applying the same criterion to the full causal transcript separates interface-induced conflicts from ambiguity no deterministic causal scheduler can resolve. Near aliasing imposes a necessary scheduler sensitivity, while affine gain analysis shows that dynamic stability can coexist with persistent physical bias. An exact-truth Europa benchmark makes the physical consequence explicit: a bounded, nominal-looking observer tracks the wrong interface for 51.2 km and reaches 0.748 km displacement. Exact declared-information matching shows that identical scheduler inputs can require incompatible gains after optimization over the packet-only policy class, while causal refinement restores selection capacity without guaranteeing action realization. Operation IceBridge replays on real data show that packet-restricted actions can alter subsequent prediction after later gains and measurements coincide, while coarse tracking remains apparently normal. Nominal diagnostics and measurement agreement therefore do not certify decision or dynamical sufficiency. The fundamental limitation lies in whether the information interface preserves distinctions required for acceptable actions, not in the complexity of the policy operating on that interface.</p></div>
+            </details>
           </article>
           <article class="paper" id="acc">
             <div class="paper-meta"><span>ACC 2027</span><span class="status submitted">Submitted</span></div>
@@ -107,6 +115,10 @@
             <p class="paper-authors">Aditi Acharya, Andrew Fleck</p>
             <p>How the effects of past observer actions can propagate without appearing in current measurements, then become visible later.</p>
             <div class="paper-topics" aria-label="Topics"><span>Hidden error dynamics</span><span>Re-exposure</span></div>
+            <details class="paper-abstract">
+              <summary aria-label="Read abstract for ACC paper">Abstract</summary>
+              <div class="abstract-content"><p>A completed observer action can end while the state displacement it created remains dynamically active. We introduce this action-generated displacement as a historical footprint and isolate its first-generation evolution by holding all later applied observer actions common. The footprint can remain nonzero while disappearing from the differential innovation, leaving the common correction with no differential effect on the separation. We prove that exact differential silence forces prediction-only propagation independently of the common innovation-gain sequence, then characterize first re-exposure, the ensuing common correction, and a selected post-update forecast that can retain dependence on the completed intervention. A uniformly exponentially stable witness realizes the complete chronology and shows that the footprint can be eventually forgotten only after producing a nonzero finite-horizon consequence. Thus historical forgetting does not imply historical harmlessness. Paired executions of the native Astrobee estimator on recorded flight data demonstrate the initiating phenomenon in an implemented flight estimator: one completed correction creates a measurable state footprint that persists after the intervention, survives native propagation, and later produces nonzero innovation and conditional forecast differences. The action can end while its dynamical influence remains.</p></div>
+            </details>
           </article>
         </div>
       </div>
