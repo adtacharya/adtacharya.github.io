@@ -22,7 +22,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p _site
-          cp index.html styles.css favicon.svg .nojekyll _site/
+          cp index.html about.html research.html styles.css favicon.svg .nojekyll _site/
           for directory in assets files; do
             if [ -d "$directory" ]; then cp -R "$directory" _site/; fi
           done

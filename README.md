@@ -1,6 +1,6 @@
 # Aditi Acharya — personal website
 
-A small static website for GitHub Pages. No framework, package installation, external fonts, tracking, or build step. `index.html` contains the content; `styles.css` controls the design. The decorative trajectory graphic is original SVG artwork, not a plotted research result.
+A small static website for GitHub Pages. No framework, package installation, external fonts, tracking, or build step. `index.html` contains the homepage and publications; `about.html` covers background and consulting; `research.html` explains the research questions, methods, and experimental context. All three share `styles.css`. The decorative trajectory graphic is original SVG artwork, not a plotted research result.
 
 ## Run locally
 
@@ -16,7 +16,9 @@ Open http://localhost:3000. You can also open `index.html` directly. `npm run de
 
 - **Introduction:** edit the `.hero-copy` content in `index.html`.
 - **Recent:** add an `<article class="update">` to `.updates`, newest first. Include a machine-readable month such as `<time datetime="2027-01">Jan 2027</time>`. Keep two to four recent entries.
-- **Research:** each paper is an `<article class="paper">`. Keep the IDs (`cdc`, `sii`, `acc`) stable because Recent links to them.
+- **About:** edit `about.html` for research background and technical consulting.
+- **Research themes:** edit `research.html`; theme links point to the publication records on the homepage.
+- **Publications:** each paper is an `<article class="paper">`. Keep the IDs (`cdc`, `sii`, `acc`) stable because Recent links to them.
 - **Paper and code links:** add permanent links inside the relevant paper entry once their public destinations are verified. Add a separate Recent entry for a code release; do not announce planned releases as completed.
 - **Contact:** edit the email and GitHub links in the contact section.
 
@@ -24,7 +26,7 @@ Put downloadable PDFs in a `files/` folder and link them with a relative path su
 
 ## Export a preview and source archive
 
-Edit the source files in this folder, then regenerate both exports with:
+Edit the source files in this folder, then regenerate the page previews and source archive with:
 
 ```sh
 python3 scripts/package_site.py
@@ -32,7 +34,7 @@ python3 scripts/package_site.py
 
 The exports appear in `../website-export/`. You can choose another destination with `--output-dir`. Do not edit the exported preview as your source; regenerating it replaces it from `index.html` and `styles.css`.
 
-The standalone preview embeds the current stylesheet and favicon. If you add local PDFs or images later, use the local server to preview those relative links.
+Each standalone page preview embeds the current stylesheet and favicon, with navigation linking to the other exported previews. Keep all three preview files together. If you add local PDFs or images later, use the local server to preview those relative links.
 
 ## Publications
 
@@ -50,4 +52,4 @@ The workflow uploads only the site files and optional public assets, not this RE
 
 GitHub's setup documentation: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
 
-If a custom domain is chosen, configure it in GitHub Pages and DNS, then add the corresponding canonical URL and social preview URL to `index.html`.
+If a custom domain is chosen, configure it in GitHub Pages and DNS, then add the corresponding canonical URL and social preview URL on each page.
