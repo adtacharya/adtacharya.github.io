@@ -1,6 +1,6 @@
 # Aditi Acharya — personal website
 
-A small static website for GitHub Pages. No framework, package installation, external fonts, tracking, or build step. `index.html` contains the homepage and publications; `about.html` covers background and consulting; `research.html` explains the research questions, methods, and experimental context. All three share `styles.css`. The decorative trajectory graphic is original SVG artwork, not a plotted research result.
+A small static website for GitHub Pages. No framework, package installation, external fonts, tracking, or build step. `index.html` contains the homepage and publications, and `styles.css` controls the design. The decorative trajectory graphic is original SVG artwork, not a plotted research result.
 
 ## Run locally
 
@@ -16,8 +16,6 @@ Open http://localhost:3000. You can also open `index.html` directly. `npm run de
 
 - **Introduction:** edit the `.hero-copy` content in `index.html`.
 - **Recent:** add an `<article class="update">` to `.updates`, newest first. Include a machine-readable month such as `<time datetime="2027-01">Jan 2027</time>`. Keep two to four recent entries.
-- **About:** edit `about.html` for research background and technical consulting.
-- **Research themes:** edit `research.html`; theme links point to the publication records on the homepage.
 - **Publications:** each paper is an `<article class="paper">`. Keep the IDs (`cdc`, `sii`, `acc`) stable because Recent links to them.
 - **Paper and code links:** add permanent links inside the relevant paper entry once their public destinations are verified. Add a separate Recent entry for a code release; do not announce planned releases as completed.
 - **Contact:** edit the email and GitHub links in the contact section.
@@ -34,7 +32,7 @@ python3 scripts/package_site.py
 
 The exports appear in `../website-export/`. You can choose another destination with `--output-dir`. Do not edit the exported preview as your source; regenerating it replaces it from `index.html` and `styles.css`.
 
-Each standalone page preview embeds the current stylesheet and favicon, with navigation linking to the other exported previews. Keep all three preview files together. If you add local PDFs or images later, use the local server to preview those relative links.
+The standalone homepage preview embeds the current stylesheet and favicon. If you add local PDFs or images later, use the local server to preview those relative links.
 
 ## Publications
 
