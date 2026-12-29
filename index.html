@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aditi Acharya studies nonlinear dynamical systems and control theory, including observer design, state estimation, and stability analysis.">
+  <meta name="description" content="Aditi Acharya studies how modeling assumptions, information constraints, and feedback architectures shape stability and performance in nonlinear dynamical systems.">
   <meta name="theme-color" content="#101f30">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://adtacharya.github.io/">
   <link rel="canonical" href="https://adtacharya.github.io/">
   <meta property="og:title" content="Aditi Acharya | Nonlinear Systems">
-  <meta property="og:description" content="Aditi Acharya studies nonlinear dynamical systems and control theory, including observer design, state estimation, and stability analysis.">
+  <meta property="og:description" content="Aditi Acharya studies how modeling assumptions, information constraints, and feedback architectures shape stability and performance in nonlinear dynamical systems.">
   <title>Aditi Acharya | Nonlinear Systems</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -20,7 +20,8 @@
     <div class="shell header-inner">
       <a class="wordmark" href="#home" aria-label="Aditi Acharya, home">AA<span class="wordmark-line" aria-hidden="true"></span></a>
       <nav aria-label="Main navigation">
-        <a href="index.html#research">Publications</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -30,9 +31,12 @@
       <div class="shell hero-inner">
         <div class="hero-copy">
           <h1 id="name">Aditi<br>Acharya<span class="name-period">.</span></h1>
-          <p class="intro">I study nonlinear dynamical systems and control theory. My research examines when stability and performance guarantees hold in state estimation and control, where they break down, and what interventions can restore them.</p>
-          <p class="intro">Applications include tracking objects in UAV imagery under varying conditions, tracking underwater targets over extended periods, identifying subsurface layers in ice-penetrating radar data from Earth and simulations of Europa, and estimating the motion of free-flying robots using NASA’s Astrobee flight data.</p>
-          <div class="hero-actions"><a class="hero-link" href="#research">Selected publications</a></div>
+          <p class="intro">I study nonlinear dynamical systems and control theory. My research investigates how modeling assumptions, information constraints, and feedback architectures shape the stability, robustness, and performance of dynamical systems.</p>
+          <p class="intro">I characterize the mechanisms underlying the loss of mathematical guarantees, establish fundamental limits on their recovery, and develop control architectures that restore them where possible.</p>
+          <div class="hero-actions">
+            <a class="hero-link" href="#research">Research</a>
+            <a class="hero-link" href="#publications">Selected publications</a>
+          </div>
         </div>
         <div class="geometry" aria-hidden="true">
           <svg focusable="false" viewBox="0 0 480 490" xmlns="http://www.w3.org/2000/svg" fill="none">
@@ -59,13 +63,39 @@
           </svg>
         </div>
       </div>
-      <div class="shell hero-footer"><span>Observers / Reliability / State Estimation</span></div>
+      <div class="shell hero-footer"><span>Nonlinear Dynamics / Stability Theory / Feedback Design</span></div>
+    </section>
+
+    <section class="shell section research-section" id="research" aria-labelledby="research-title">
+      <div class="section-label"><h2 id="research-title">Research</h2><p>Nonlinear systems &amp; control</p></div>
+      <div>
+        <!-- The four research questions can be replaced individually with statements. -->
+        <div class="research-areas">
+          <div>
+            <h3>Mathematical modeling and dynamical structure</h3>
+            <p>How do modeling assumptions, approximations and neglected interconnections affect the evolution of nonlinear systems?</p>
+          </div>
+          <div>
+            <h3>Stability and robustness</h3>
+            <p>Which dynamical properties persist under perturbations, uncertainty and changes in system geometry? Under what conditions do existing guarantees fail?</p>
+          </div>
+          <div>
+            <h3>Information and control architectures</h3>
+            <p>How do information constraints and feedback interconnections limit achievable performance? When can architectural modifications recover a desired guarantee?</p>
+          </div>
+          <div>
+            <h3>Experimental investigation</h3>
+            <p>How accurately do theoretical predictions characterize implemented systems, and what additional dynamical mechanisms emerge when their underlying assumptions are relaxed?</p>
+          </div>
+        </div>
+        <p class="research-context">I develop and experimentally evaluate mathematical results in nonlinear state estimation and control. My experimental work spans aerial and underwater tracking, planetary and terrestrial radar sounding, and spacecraft navigation.</p>
+      </div>
     </section>
 
     <section class="shell section recent-section" id="recent" aria-labelledby="recent-title">
       <div class="section-label"><h2 id="recent-title">Recent</h2><p>Presentations &amp; updates</p></div>
       <div class="updates">
-        <!-- Add real milestones here, newest first. Keep permanent links in Research. -->
+        <!-- Add real milestones here, newest first. Keep permanent links in Selected Publications. -->
         <article class="update">
           <time datetime="2026-12">Dec 2026</time>
           <div><span class="update-type">Conference presentation</span><p>Presented <a href="#cdc">Geometry–Induced Contraction Degradation and Stabilization of Learning-Enabled Observers</a> at the <a href="https://cdc2026.ieeecss.org/">2026 IEEE Conference on Decision and Control (CDC)</a> in Honolulu.</p></div>
@@ -81,12 +111,12 @@
       </div>
     </section>
 
-    <section class="research-section" id="research" aria-labelledby="research-title">
+    <section class="publications-section" id="publications" aria-labelledby="publications-title">
       <div class="shell section">
-        <div class="section-label"><h2 id="research-title">Publications</h2><p>Selected papers &amp; preprints</p></div>
+        <div class="section-label"><h2 id="publications-title">Selected Publications</h2><p>Papers &amp; preprints</p></div>
         <div class="papers">
           <article class="paper" id="cdc">
-            <div class="paper-meta"><a href="https://cdc2026.ieeecss.org/" title="2026 IEEE Conference on Decision and Control (CDC)">IEEE CDC 2026</a><span class="status">Accepted</span></div>
+            <div class="paper-meta"><a href="https://cdc2026.ieeecss.org/" title="2026 IEEE Conference on Decision and Control (CDC)">IEEE CDC 2026</a><span class="status">Presented</span></div>
             <h3>Geometry–Induced Contraction Degradation and Stabilization of Learning-Enabled Observers</h3>
             <p class="paper-authors">Aditi Acharya, Andrew Fleck</p>
             <p>An observer can lose contraction even when its learned measurements are accurate. We derive an exact criterion for when scalar gain adjustment can restore strict Euclidean contraction and when measurement geometry rules it out for every admissible gain.</p>
@@ -94,6 +124,33 @@
             <details class="paper-abstract">
               <summary aria-label="Read abstract for CDC paper">Abstract</summary>
               <div class="abstract-content"><p>Learned perception models increasingly serve as measurement maps within nonlinear observers. Their state-dependent Jacobians introduce measurement geometry that measurement-value accuracy does not constrain. Even when measurements satisfy standard accuracy criteria, the corresponding one-step Euclidean error operator can be noncontractive. Improving measurement accuracy or retuning the correction strength may leave this observer-level contraction failure unresolved. We derive the exact estimation-error operator and use it to determine whether scalar-gain adjustment can restore contraction or the correction structure must change. The analysis separates three distinct cases: a conservative certificate may be inconclusive, the nominal gain may be exactly noncontractive, or the correction geometry may lie beyond scalar-gain repair. Convexity makes this recovery boundary exactly computable. When scalar recovery remains possible, uncertainty-aware envelopes define a safe projection that changes the nominal gain only when contraction and same-state improvement are certified. Uniform local certification yields exponential error decay and explicit disturbance-dependent bounds. The method uses local composite-Jacobian information or a certified approximation and requires no retraining. Scalar experiments demonstrate certified contraction recovery and improved tracking when the geometry permits. Controlled real-image experiments provide numerical evidence of scalar-unrecoverable contraction loss despite accurate learned measurements.</p></div>
+            </details>
+            <details class="paper-results">
+              <summary aria-label="Experimental results for CDC paper">Experimental Results</summary>
+              <figure>
+                <table class="factor-chart">
+                  <caption>Peak one-step Euclidean amplification factor</caption>
+                  <thead><tr><th scope="col">Condition</th><th scope="col">Fixed gain</th><th scope="col">Safe projection</th></tr></thead>
+                  <tbody>
+                  <tr>
+                    <th scope="row">Deterministic</th>
+                    <td style="--factor: 1.244">1.244</td>
+                    <td style="--factor: 0.413">0.413</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Bounded noise</th>
+                    <td style="--factor: 1.250">1.250</td>
+                    <td style="--factor: 0.439">0.439</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Gaussian noise</th>
+                    <td style="--factor: 1.250">1.250</td>
+                    <td style="--factor: 0.443">0.443</td>
+                  </tr>
+                  </tbody>
+                </table>
+                <figcaption>With fixed gain, peak amplification exceeded 1 in all three experiments. Safe projection kept the factor below 0.45 at every evaluated step across 111 scalar test conditions. <a href="https://arxiv.org/abs/2608.14925">CDC 2026, Section III</a></figcaption>
+              </figure>
             </details>
             <div class="paper-links"><a href="https://arxiv.org/abs/2608.14925" aria-label="CDC paper preprint on arXiv">Preprint · arXiv</a></div>
           </article>
@@ -106,6 +163,18 @@
             <details class="paper-abstract">
               <summary aria-label="Read abstract for SII paper">Abstract</summary>
               <div class="abstract-content"><p>Observer scheduling can fail before policy design begins: a prescribed information interface can map histories requiring incompatible next actions to the same scheduler input. We formalize this failure as information–action geometry under causal compression. Coherent corruption makes the obstruction physically consequential by allowing a bounded, diagnostically nominal observer to follow the wrong physical interface. An exact fiberwise criterion determines whether any deterministic packet-only scheduler can satisfy all histories, and its minimax value gives the exact worst-case violation remaining after optimization over the entire packet-only policy class. Applying the same criterion to the full causal transcript separates interface-induced conflicts from ambiguity no deterministic causal scheduler can resolve. Near aliasing imposes a necessary scheduler sensitivity, while affine gain analysis shows that dynamic stability can coexist with persistent physical bias. An exact-truth Europa benchmark makes the physical consequence explicit: a bounded, nominal-looking observer tracks the wrong interface for 51.2 km and reaches 0.748 km displacement. Exact declared-information matching shows that identical scheduler inputs can require incompatible gains after optimization over the packet-only policy class, while causal refinement restores selection capacity without guaranteeing action realization. Operation IceBridge replays on real data show that packet-restricted actions can alter subsequent prediction after later gains and measurements coincide, while coarse tracking remains apparently normal. Nominal diagnostics and measurement agreement therefore do not certify decision or dynamical sufficiency. The fundamental limitation lies in whether the information interface preserves distinctions required for acceptable actions, not in the complexity of the policy operating on that interface.</p></div>
+            </details>
+            <details class="paper-results">
+              <summary aria-label="Experimental results for SII paper">Experimental Results</summary>
+              <figure>
+                <h4>Why the tested gain map failed on all 59 conflicting pairs</h4>
+                <div class="conflict-chart" aria-hidden="true"><span>47</span><span>12</span></div>
+                <ul class="conflict-key">
+                  <li><strong>47 pairs</strong> received the same gain after projection.</li>
+                  <li><strong>12 pairs</strong> received different gains, but at least one gain was unacceptable.</li>
+                </ul>
+                <figcaption>In the Europa simulation, 59 of 256 matched pairs had no common acceptable gain on the tested grid. An added scalar distinguished every conflicting pair, but the prescribed mapping resolved none of the conflicts. <a href="https://arxiv.org/abs/2612.45293">SII 2027, Fig. 3</a></figcaption>
+              </figure>
             </details>
             <div class="paper-links"><a href="https://arxiv.org/abs/2612.45293" aria-label="SII paper preprint on arXiv">Preprint · arXiv</a></div>
           </article>
