@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research | Aditi Acharya</title>
+  <meta name="description" content="Aditi Acharya’s research on nonlinear dynamics, stability, recoverability and feedback architectures, with examples from state estimation and control.">
+  <meta name="theme-color" content="#101f30">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adtacharya.github.io/research.html">
+  <meta property="og:title" content="Research | Aditi Acharya">
+  <meta property="og:description" content="Nonlinear dynamics, stability and the limits of feedback design. Mathematical examples and experimental results from Aditi Acharya’s work on state estimation.">
+  <link rel="canonical" href="https://adtacharya.github.io/research.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="Aditi Acharya, home">AA<span class="wordmark-line" aria-hidden="true"></span></a>
+      <nav aria-label="Main navigation">
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="hero research-hero">
+      <div class="shell research-head">
+        <div>
+          <a class="author-link" href="index.html">Aditi Acharya</a>
+          <h1>Research<span class="name-period">.</span></h1>
+          <p class="intro">I study nonlinear dynamical systems and control theory. I reconstruct the equations and interconnections of a feedback system to identify which assumptions its guarantees depend on. I then examine what persists when those assumptions change and where intervention remains possible.</p>
+        </div>
+        <nav class="research-index" aria-label="On this page">
+          <a href="#modeling">Nonlinear dynamics and modeling</a>
+          <a href="#stability">Stability and recoverability</a>
+          <a href="#architectures">Information and feedback</a>
+          <a href="#experiments">Experimental investigation</a>
+        </nav>
+      </div>
+    </div>
+    <div class="shell research-body">
+      <section id="modeling" aria-labelledby="modeling-title">
+        <h2 id="modeling-title">Nonlinear dynamics and mathematical modeling</h2>
+        <div>
+          <p>I trace how perturbations propagate through interconnected systems. In particular, I study what changes when a model combines several physical effects into one uncertainty term or replaces a nonlinear map with its derivative at a single operating point.</p>
+          <p>In nonlinear state estimation, the true state and its estimate can lie in regions with different measurement sensitivities. Integrating the measurement Jacobian along the segment between them gives an exact expression for the measurement difference. Since the true state is generally unavailable, I bound the error incurred by evaluating the Jacobian at the estimate.</p>
+          <div class="example">
+            <h3>A pointwise approximation can reverse the prediction</h3>
+            <p>Consider the scalar measurement <i>h</i>(<i>x</i>) = <i>x</i>², a true state of 2 and an estimate of 1. The derivative at the estimate is 2. The average slope between the two states is 3.</p>
+            <figure class="slope-example">
+              <svg viewBox="0 0 360 200" role="img" aria-labelledby="plot-title plot-desc" xmlns="http://www.w3.org/2000/svg">
+                <title id="plot-title">Local and average slopes of a quadratic measurement</title>
+                <desc id="plot-desc">Starting at (1, 1), the tangent reaches (2, 3) while the secant reaches the true point (2, 4). The quadratic lies between the lines.</desc>
+                <path d="M38 20V166H314M38 136H284M38 76H284M38 46H284M64 166V136M284 166V46" stroke="#c7d5dc" fill="none"/>
+                <path d="M64 136Q174 106 284 46" fill="none" stroke="#101f30" stroke-width="2.5"/>
+                <path d="M64 136L284 46" stroke="#187571" stroke-width="2.5"/>
+                <path d="M64 136L284 76" stroke="#99512c" stroke-dasharray="6 4" stroke-width="2.5"/>
+                <g fill="#101f30"><circle cx="64" cy="136" r="4"/><circle cx="284" cy="46" r="4"/></g>
+                <circle cx="284" cy="76" r="3.5" fill="#99512c"/>
+                <g font-size="13" font-family="Arial, sans-serif" fill="#142539">
+                  <text x="42" y="16" font-style="italic">h(x)</text>
+                  <text x="320" y="170" font-style="italic">x</text>
+                  <text x="64" y="187" text-anchor="middle">1</text>
+                  <text x="284" y="187" text-anchor="middle">2</text>
+                  <text x="295" y="49">4</text><text x="295" y="80">3</text><text x="20" y="140">1</text>
+                  <text x="118" y="64" fill="#16605f">Secant</text>
+                  <text x="217" y="131" fill="#854321">Tangent</text>
+                </g>
+                <path d="M159 68L170 90" stroke="#187571"/>
+                <path d="M242 116L234 93" stroke="#99512c"/>
+              </svg>
+              <figcaption>The secant gives the exact change in the measurement. The tangent gives the local approximation.</figcaption>
+            </figure>
+            <p>With identity prediction, no disturbances and a correction gain of 0.8, the pointwise model predicts an error multiplier of 1 − 0.8 × 2 = −0.6. The exact multiplier is 1 − 0.8 × 3 = −1.4. The error magnitude grows by 40% in one step. The approximation predicts a 40% decrease.</p>
+          </div>
+          <a class="paper-ref" href="index.html#cdc">CDC 2026 · Measurement geometry and observer contraction</a>
+        </div>
+      </section>
+
+      <section id="stability" aria-labelledby="stability-title">
+        <h2 id="stability-title">Stability, robustness and recoverability</h2>
+        <div>
+          <p>I use contraction theory, Lyapunov methods and matrix analysis to study when perturbations decay, persist or amplify. I distinguish a conservative bound that fails to certify contraction from a loss of contraction in the dynamics themselves. I then determine whether the available feedback law can recover the desired property under uncertainty.</p>
+          <div class="example">
+            <h3>A direction that gain tuning cannot correct</h3>
+            <p>In our observer analysis, the one-step error operator is <span class="math"><i>F</i> − α<i>G</i></span>. The matrix <i>F</i> describes prediction, <i>G</i> describes how the correction acts across error directions, and α sets its strength.</p>
+            <p>If <i>Gz</i> = 0 for a nonzero direction <i>z</i>, then every scalar gain leaves that direction subject to prediction alone.</p>
+            <p class="identity">(<i>F</i> − α<i>G</i>)<i>z</i> = <i>Fz</i></p>
+            <p>If prediction preserves or increases the Euclidean length of <i>z</i>, no scalar gain can give strict one-step contraction in every direction. This identifies a limit of the correction structure. It leaves open the possibility of convergence over several steps.</p>
+          </div>
+          <p>I use bounds on Jacobian uncertainty to test whether a change in gain can guarantee the requested contraction margin and improve the worst-case factor at the same state pair. If the bounds are inconclusive, the observer retains its nominal gain.</p>
+          <a class="paper-ref" href="index.html#cdc">CDC 2026 · Scalar-gain recovery and its limits</a>
+        </div>
+      </section>
+
+      <section id="architectures" aria-labelledby="architectures-title">
+        <h2 id="architectures-title">Information and feedback architectures</h2>
+        <div>
+          <p>I study how sensing, memory and communication determine which feedback actions a system can implement. I use set-theoretic and minimax methods to characterize when the available information suffices for a decision and to quantify the smallest worst-case violation when it does not.</p>
+          <div class="example">
+            <h3>Two radar histories, one scheduler input</h3>
+            <p>In a controlled Europa radar simulation, we constructed two histories that produced identical values in all 19 fields available to the observer’s gain scheduler. One history corresponded to the ocean interface and the other to an internal ice reflector.</p>
+            <p>At a regret tolerance of 10<sup>−4</sup> km², we tested 1,001 normalized gains. The ocean history required a gain of at most 0.193. The internal reflector history required at least 0.999. No deterministic rule using that same input could select an acceptable tested gain for both.</p>
+          </div>
+          <p>I am interested in extending this analysis to distributed observers and layered multi-agent systems. A central design problem is determining which distinctions another agent can supply and how quickly they must reach the observer to affect its next correction.</p>
+          <a class="paper-ref" href="index.html#sii">SII 2027 · Information constraints in observer scheduling</a>
+        </div>
+      </section>
+
+      <section id="experiments" aria-labelledby="experiments-title">
+        <h2 id="experiments-title">Experimental investigation</h2>
+        <div>
+          <p>I design experiments to isolate a proposed mechanism, test the assumptions behind a guarantee and measure how conservative its bounds are. When the observed behavior departs from the prediction, I return to the equations and trace which interactions the model omitted.</p>
+          <p>In controlled experiments with aerial and underwater imagery, we translated and scaled images and measured how the detectors responded. Seven of the 14 tested state pairs met the accuracy criteria. On all seven, the computed nominal error operator could amplify errors in at least one direction. <a class="text-link" href="index.html#cdc">CDC 2026</a></p>
+          <div class="example">
+            <h3>Testing what happens after information is restored</h3>
+            <p>In the Europa experiment, 59 of 256 matched pairs admitted no common acceptable gain on the tested grid. Adding one scalar distinguished the two histories in every conflicting pair. We then tested whether the prescribed gain map could use that distinction.</p>
+            <p>For 47 pairs, projection assigned both histories the same gain. For the remaining 12, the gains differed, but at least one was unacceptable. That second test located the failure in how the scheduler converted the added information into action.</p>
+          </div>
+          <p>My experimental work spans aerial and underwater tracking, ice-penetrating radar and spacecraft navigation. Alongside controlled simulations, I use recorded imagery, radar measurements and flight data to examine how these mechanisms appear in practice.</p>
+          <a class="paper-ref" href="index.html#sii">SII 2027 · Europa simulations and Operation IceBridge replays</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="shell site-footer">
+    <a href="index.html">← Aditi Acharya</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>

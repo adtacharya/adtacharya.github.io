@@ -1,6 +1,6 @@
 # Aditi Acharya — personal website
 
-A small static website for GitHub Pages. No framework, package installation, external fonts, tracking, or build step. `index.html` contains the homepage and publications, and `styles.css` controls the design. The decorative trajectory graphic is original SVG artwork, not a plotted research result.
+A small static website for GitHub Pages. No framework, package installation, external fonts, tracking, or build step. `index.html` contains the homepage and publications, `research.html` expands on each research area, and `styles.css` controls the design. The decorative trajectory graphic is original SVG artwork, not a plotted research result.
 
 ## Run locally
 
@@ -15,6 +15,7 @@ Open http://localhost:3000. You can also open `index.html` directly. `npm run de
 ## Edit
 
 - **Introduction:** edit the `.hero-copy` content in `index.html`.
+- **Research:** keep the short summaries in `index.html` linked to the corresponding section IDs in `research.html`.
 - **Recent:** add an `<article class="update">` to `.updates`, newest first. Include a machine-readable month such as `<time datetime="2027-01">Jan 2027</time>`. Keep two to four recent entries.
 - **Publications:** each paper is an `<article class="paper">`. Keep the IDs (`cdc`, `sii`, `acc`) stable because Recent links to them.
 - **Paper and code links:** add permanent links inside the relevant paper entry once their public destinations are verified. Add a separate Recent entry for a code release; do not announce planned releases as completed.
@@ -32,7 +33,7 @@ python3 scripts/package_site.py
 
 The exports appear in `../website-export/`. You can choose another destination with `--output-dir`. Do not edit the exported preview as your source; regenerating it replaces it from `index.html` and `styles.css`.
 
-The standalone homepage preview embeds the current stylesheet and favicon. If you add local PDFs or images later, use the local server to preview those relative links.
+Both linked page previews embed the current stylesheet and favicon. If you add local PDFs or images later, use the local server to preview those relative links.
 
 ## Publications
 

@@ -20,7 +20,7 @@
     <div class="shell header-inner">
       <a class="wordmark" href="#home" aria-label="Aditi Acharya, home">AA<span class="wordmark-line" aria-hidden="true"></span></a>
       <nav aria-label="Main navigation">
-        <a href="#research">Research</a>
+        <a href="research.html">Research</a>
         <a href="#publications">Publications</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -34,7 +34,7 @@
           <p class="intro">I study nonlinear dynamical systems and control theory. My research investigates how modeling assumptions, information constraints, and feedback architectures shape the stability, robustness, and performance of dynamical systems.</p>
           <p class="intro">I characterize the mechanisms underlying the loss of mathematical guarantees, establish fundamental limits on their recovery, and develop control architectures that restore them where possible.</p>
           <div class="hero-actions">
-            <a class="hero-link" href="#research">Research</a>
+            <a class="hero-link" href="research.html">Research</a>
             <a class="hero-link" href="#publications">Selected publications</a>
           </div>
         </div>
@@ -67,28 +67,27 @@
     </section>
 
     <section class="shell section research-section" id="research" aria-labelledby="research-title">
-      <div class="section-label"><h2 id="research-title">Research</h2><p>Nonlinear systems &amp; control</p></div>
-      <div>
-        <!-- The four research questions can be replaced individually with statements. -->
-        <div class="research-areas">
-          <div>
-            <h3>Mathematical modeling and dynamical structure</h3>
-            <p>How do modeling assumptions, approximations and neglected interconnections affect the evolution of nonlinear systems?</p>
-          </div>
-          <div>
-            <h3>Stability and robustness</h3>
-            <p>Which dynamical properties persist under perturbations, uncertainty and changes in system geometry? Under what conditions do existing guarantees fail?</p>
-          </div>
-          <div>
-            <h3>Information and control architectures</h3>
-            <p>How do information constraints and feedback interconnections limit achievable performance? When can architectural modifications recover a desired guarantee?</p>
-          </div>
-          <div>
-            <h3>Experimental investigation</h3>
-            <p>How accurately do theoretical predictions characterize implemented systems, and what additional dynamical mechanisms emerge when their underlying assumptions are relaxed?</p>
-          </div>
-        </div>
-        <p class="research-context">I develop and experimentally evaluate mathematical results in nonlinear state estimation and control. My experimental work spans aerial and underwater tracking, planetary and terrestrial radar sounding, and spacecraft navigation.</p>
+      <div class="section-label">
+        <h2 id="research-title"><a href="research.html">Research <span aria-hidden="true">→</span></a></h2>
+        <p>Nonlinear systems &amp; control</p>
+      </div>
+      <div class="research-areas">
+        <a href="research.html#modeling">
+          <h3>Nonlinear dynamics and mathematical modeling</h3>
+          <p>I study how modeling assumptions and approximations obscure interactions that shape the evolution of nonlinear systems.</p>
+        </a>
+        <a href="research.html#stability">
+          <h3>Stability, robustness and recoverability</h3>
+          <p>I determine when stability guarantees fail and which changes to the feedback law can restore them.</p>
+        </a>
+        <a href="research.html#architectures">
+          <h3>Information and feedback architectures</h3>
+          <p>I characterize what information a controller or observer needs to select an acceptable action.</p>
+        </a>
+        <a class="research-method" href="research.html#experiments">
+          <h3>Experimental investigation</h3>
+          <p>I use controlled experiments and recorded data to test assumptions, assess bounds and investigate discrepancies between theory and observed behavior.</p>
+        </a>
       </div>
     </section>
 
