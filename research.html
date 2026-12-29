@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Aditi Acharya</title>
-  <meta name="description" content="Aditi Acharya’s research on contraction theory, hidden parameter dependencies, transitions to instability and the timing of feedback intervention.">
+  <meta name="description" content="Aditi Acharya’s research on the persistence of dynamical influence, hidden parameter dependencies, transitions to instability and the timing of feedback intervention.">
   <meta name="theme-color" content="#101f30">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://adtacharya.github.io/research.html">
@@ -32,7 +32,7 @@
         <div>
           <a class="author-link" href="index.html">Aditi Acharya</a>
           <h1>Research<span class="name-period">.</span></h1>
-          <p class="intro">I study how parameters embedded in nonlinear dynamics can amplify errors while measurements remain close to their expected values. My aim is to develop contraction theory further to characterize when that influence persists, when a system crosses a stability boundary, and how long feedback can still recover the desired behavior.</p>
+          <p class="intro">I develop theory to characterize the persistence of dynamical influence in nonlinear systems. I study how parameters and feedback interconnections govern the evolution of the state, how their effects can persist with little indication in the measurements, and when those effects limit the possibility of recovery.</p>
         </div>
         <nav class="research-index" aria-label="On this page">
           <a href="#modeling">Nonlinear dynamics and modeling</a>
@@ -46,7 +46,7 @@
       <section id="modeling" aria-labelledby="modeling-title">
         <h2 id="modeling-title">Nonlinear dynamics and mathematical modeling</h2>
         <div>
-          <p>I reconstruct the equations and interconnections of a feedback system to identify dependencies that modeling assumptions may obscure. A parameter absorbed into an uncertainty term can change how the system propagates existing errors. A measurement may reveal very little of that change. A second effect can persist even after the parameter returns to its nominal value, because the state has already evolved along a different trajectory.</p>
+          <p>I reconstruct the equations and interconnections of a feedback system to identify dependencies that modeling assumptions may obscure. For example, a parameter absorbed into an uncertainty term can change how the dynamics amplify an existing error. While the parameter is active, that amplification may be difficult to detect. Even after the parameter returns to its nominal value, the state it helped produce can alter subsequent behavior.</p>
           <p>I examine these mechanisms by comparing the dynamics before and after a modeling approximation. A simple case arises when a derivative at one operating point stands in for the behavior of a nonlinear map across a finite interval.</p>
           <p>In nonlinear state estimation, the true state and its estimate can lie in regions with different measurement sensitivities. Integrating the measurement Jacobian along the segment between them gives an exact expression for the measurement difference. Since the true state is generally unavailable, I bound the error incurred by evaluating the Jacobian at the estimate.</p>
           <div class="example">
@@ -85,8 +85,8 @@
       <section id="stability" aria-labelledby="stability-title">
         <h2 id="stability-title">Stability, robustness and recoverability</h2>
         <div>
-          <p>I use contraction theory to study how the separation between trajectories evolves. A conservative bound can fail while contraction still holds. Even an exact loss of one-step Euclidean contraction leaves open whether trajectories eventually converge.</p>
-          <p>I aim to develop contraction criteria that account for both the directions in which errors grow and the times at which measurements reveal them. I am interested in the boundary between transient amplification and instability, and in the conditions under which admissible feedback can restore contraction before a performance limit is exceeded.</p>
+          <p>I use contraction theory to analyze how trajectories separate or converge and Lyapunov methods to establish stability guarantees. I distinguish the failure of a sufficient bound from the loss of the property it certifies. For example, a system can lose strict one-step Euclidean contraction and still converge over several steps.</p>
+          <p>I seek conditions that distinguish transient amplification from instability and determine when recovery is possible under constraints on sensing and actuation. In particular, I study whether the available measurements reveal the need for a correction while there is still time to act.</p>
           <div class="example">
             <h3>A direction that gain tuning cannot correct</h3>
             <p>In our observer analysis, the one-step error operator is <span class="math"><i>F</i> − α<i>G</i></span>. The matrix <i>F</i> describes prediction, <i>G</i> describes how the correction acts across error directions, and α sets its strength.</p>
