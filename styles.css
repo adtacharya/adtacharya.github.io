@@ -1019,3 +1019,29 @@ nav a[aria-current="page"] { color:var(--accent); text-decoration:underline; tex
   .research-index a { font-size:.925rem; }
   .research-head { gap:20px; }
 }
+
+.about-page {
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+  min-height:100svh;
+}
+.about-page main { flex:1; }
+.about-page h1 {
+  font-size:clamp(3rem,7vw,5.5rem);
+  margin:0;
+  padding-block:clamp(42px,6vw,74px);
+}
+.about-copy { padding-block:clamp(36px,5vw,68px); }
+.about-copy p {
+  max-width:62ch;
+  font-size:clamp(1rem,1.5vw,1.125rem);
+  line-height:1.75;
+  color:#415467;
+  margin:0;
+}
+@media(max-width:380px) {
+  .header-inner { gap:6px; }
+  .header-inner nav { gap:8px; }
+  .header-inner nav a { font-size:.8125rem; }
+}

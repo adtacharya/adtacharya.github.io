@@ -15,6 +15,7 @@ Open http://localhost:3000. You can also open `index.html` directly. `npm run de
 ## Edit
 
 - **Introduction:** edit the `.hero-copy` content in `index.html`.
+- **About:** replace the placeholder in `about.html` and remove its `lang="la"` and temporary `noindex` metadata when the biography is ready.
 - **Research:** keep the short summaries in `index.html` linked to the corresponding section IDs in `research.html`.
 - **Recent:** add an `<article class="update">` to `.updates`, newest first. Include a machine-readable month such as `<time datetime="2027-01">Jan 2027</time>`. Keep two to four recent entries.
 - **Publications:** each paper is an `<article class="paper">`. Keep the IDs (`cdc`, `sii`, `acc`) stable because Recent links to them.
@@ -33,7 +34,7 @@ python3 scripts/package_site.py
 
 The exports appear in `../website-export/`. You can choose another destination with `--output-dir`. Do not edit the exported preview as your source; regenerating it replaces it from `index.html` and `styles.css`.
 
-Both linked page previews embed the current stylesheet and favicon. If you add local PDFs or images later, use the local server to preview those relative links.
+All three linked page previews embed the current stylesheet and favicon. If you add local PDFs or images later, use the local server to preview those relative links.
 
 ## Publications
 
