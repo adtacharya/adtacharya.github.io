@@ -22,6 +22,7 @@
       <nav aria-label="Main navigation">
         <a href="about.html">About</a>
         <a href="research.html">Research</a>
+        <a href="updates.html">Updates</a>
         <a href="#publications">Publications</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -93,21 +94,25 @@
     </section>
 
     <section class="shell section recent-section" id="recent" aria-labelledby="recent-title">
-      <div class="section-label"><h2 id="recent-title">Recent</h2><p>Presentations &amp; updates</p></div>
+      <div class="section-label">
+        <h2 id="recent-title"><a href="updates.html">Recent <span aria-hidden="true">→</span></a></h2>
+        <p>Presentations &amp; updates</p>
+      </div>
       <div class="updates">
-        <!-- Add real milestones here, newest first. Keep permanent links in Selected Publications. -->
-        <article class="update">
+        <!-- Mirror the newest three entries in updates.html. -->
+        <a class="update" href="updates.html#sii-preprint">
+          <time datetime="2026-12-28">Dec 2026</time>
+          <div><span class="update-type">New preprint</span><p>When Corruption Looks Normal</p></div>
+        </a>
+        <a class="update" href="updates.html#cdc-2026">
           <time datetime="2026-12">Dec 2026</time>
-          <div><span class="update-type">Conference presentation</span><p>Presented <a href="#cdc">Geometry–Induced Contraction Degradation and Stabilization of Learning-Enabled Observers</a> at the <a href="https://cdc2026.ieeecss.org/">2026 IEEE Conference on Decision and Control (CDC)</a> in Honolulu.</p></div>
-        </article>
-        <article class="update">
+          <div><span class="update-type">Conference presentation</span><p>IEEE CDC 2026 · Honolulu, Hawaii</p></div>
+        </a>
+        <a class="update" href="updates.html#sii-2027">
           <time datetime="2026-10">Oct 2026</time>
-          <div><span class="update-type">Paper accepted</span><p><a href="#sii">When Corruption Looks Normal: Identical Inputs, Incompatible Observer Actions</a> was accepted for presentation at the <a href="https://sii2027.sice-si.org/">2027 IEEE/SICE International Symposium on System Integration (SII)</a>.</p></div>
-        </article>
-        <article class="update">
-          <time datetime="2026-04">Apr 2026</time>
-          <div><span class="update-type">Paper accepted</span><p><a href="#cdc">Geometry–Induced Contraction Degradation and Stabilization of Learning-Enabled Observers</a> was accepted for presentation at <a href="https://cdc2026.ieeecss.org/">IEEE CDC 2026</a>.</p></div>
-        </article>
+          <div><span class="update-type">Paper accepted</span><p>IEEE/SICE SII 2027 · Kobe, Japan</p></div>
+        </a>
+        <a class="paper-ref all-updates" href="updates.html">View all updates <span aria-hidden="true">→</span></a>
       </div>
     </section>
 

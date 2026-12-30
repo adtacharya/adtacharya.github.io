@@ -24,7 +24,12 @@ def main():
     stylesheet = '<link rel="stylesheet" href="styles.css">'
     favicon = 'href="favicon.svg"'
     icon = base64.b64encode((site / "favicon.svg").read_bytes()).decode("ascii")
-    previews = {"index.html": "homepage-preview.html", "research.html": "research-preview.html", "about.html": "about-preview.html"}
+    previews = {
+        "index.html": "homepage-preview.html",
+        "about.html": "about-preview.html",
+        "research.html": "research-preview.html",
+        "updates.html": "updates-preview.html",
+    }
     for source, destination in previews.items():
         html = (site / source).read_text(encoding="utf-8")
         if html.count(stylesheet) != 1 or html.count(favicon) != 1:
@@ -38,7 +43,7 @@ def main():
 
     # Keep source files and optional public assets; exclude local environment state.
     entries = [
-        "index.html", "about.html", "research.html", "styles.css", "favicon.svg", ".nojekyll", "README.md",
+        "index.html", "about.html", "research.html", "updates.html", "styles.css", "favicon.svg", ".nojekyll", "README.md",
         "package.json", ".gitignore", ".github", "scripts", "files", "assets", "CNAME",
     ]
     archive_path = output / "aditi-acharya-website.zip"
