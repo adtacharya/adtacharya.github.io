@@ -1,6 +1,6 @@
 # Aditi Acharya — personal website
 
-A small static website for GitHub Pages. No framework, package installation, external fonts, tracking, or build step. `index.html` contains the research overview and publications, `updates.html` contains the chronological archive, and `styles.css` controls the design. The decorative trajectory graphic is original SVG artwork, not a plotted research result.
+A small static website for GitHub Pages. No framework, package installation, external fonts, tracking, or build step. `index.html` contains the introduction, recent updates and publications, `updates.html` contains the chronological archive, and `styles.css` controls the design. The decorative trajectory graphic is original SVG artwork, not a plotted research result.
 
 ## Run locally
 
@@ -16,7 +16,6 @@ Open http://localhost:3000. You can also open `index.html` directly. `npm run de
 
 - **Introduction:** edit the `.hero-copy` content in `index.html`.
 - **About:** replace the placeholder in `about.html` and remove its `lang="la"` and temporary `noindex` metadata when the biography is ready.
-- **Research:** edit the summaries in `index.html#research`. Navigation points to this section while the standalone page is offline.
 - **Updates** — Add one paragraph per item under the year in `updates.html`, newest first. Use a unique permanent ID, a `time` element and a short announcement with inline links. Summarize the research in a nested `span` with class `finding`. Keep existing IDs so shared links continue to work.
 - **Recent** — Keep the three newest entries in `index.html` under `.updates`. Link each entire row to its matching update, e.g. `updates.html#cdc-2026`. Preserve older entries and IDs in the archive.
 - **Publications** — Keep the paper IDs (`cdc`, `sii`) stable so links from Updates still work.
