@@ -27,7 +27,6 @@ def main():
     previews = {
         "index.html": "homepage-preview.html",
         "about.html": "about-preview.html",
-        "research.html": "research-preview.html",
         "updates.html": "updates-preview.html",
     }
     for source, destination in previews.items():
@@ -43,7 +42,7 @@ def main():
 
     # Keep source files and optional public assets; exclude local environment state.
     entries = [
-        "index.html", "about.html", "research.html", "updates.html", "styles.css", "favicon.svg", ".nojekyll", "README.md",
+        "index.html", "about.html", "updates.html", "styles.css", "favicon.svg", ".nojekyll", "README.md",
         "package.json", ".gitignore", ".github", "scripts", "files", "assets", "CNAME",
     ]
     archive_path = output / "aditi-acharya-website.zip"
