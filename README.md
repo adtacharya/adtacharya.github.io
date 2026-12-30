@@ -17,7 +17,7 @@ Open http://localhost:3000. You can also open `index.html` directly. `npm run de
 - **Introduction:** edit the `.hero-copy` content in `index.html`.
 - **About:** replace the placeholder in `about.html` and remove its `lang="la"` and temporary `noindex` metadata when the biography is ready.
 - **Research:** keep the short summaries in `index.html` linked to the corresponding section IDs in `research.html`.
-- **Updates** — Add one paragraph per item under the year in `updates.html`, newest first. Use a unique permanent ID, a `time` element and a short sentence with inline links. Keep existing IDs so shared links continue to work.
+- **Updates** — Add one paragraph per item under the year in `updates.html`, newest first. Use a unique permanent ID, a `time` element and a short announcement with inline links. Summarize the research in a nested `span` with class `finding`. Keep existing IDs so shared links continue to work.
 - **Recent** — Keep the three newest entries in `index.html` under `.updates`. Link each entire row to its matching update, e.g. `updates.html#cdc-2026`. Preserve older entries and IDs in the archive.
 - **Publications** — Keep the paper IDs (`cdc`, `sii`) stable so links from Research and Updates still work.
 - **Paper and code links:** add permanent links inside the relevant paper entry once their public destinations are verified. Add a separate Recent entry for a code release; do not announce planned releases as completed.
